@@ -1,0 +1,17 @@
+{
+  "name": "studio-video-claude",
+  "owner": {
+    "name": "Nicolas Aubin"
+  },
+  "metadata": {
+    "description": "Studio vidéo pour Claude Code : montage, scripts, pubs en lot et VSL."
+  },
+  "plugins": [
+    {
+      "name": "studio-video",
+      "source": "./",
+      "description": "Studio vidéo complet : montage à ton image de marque, scripts YAP, pubs en lot à la Hormozi et VSL.",
+      "version": "1.0.0"
+    }
+  ]
+}
