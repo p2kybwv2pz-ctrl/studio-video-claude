@@ -71,8 +71,8 @@ Afficher à l'écran le moyen de contact du kit.
 **Nommer les fichiers** dans `01-Rushs/pubs/` : `H01`…`H50`, `M1-demo`, `M2-temoignage`…, `C1`…`C3`.
 
 **Assembler** :
-1. Monter et sous-titrer chaque morceau UNE fois avec le skill `montage-video`, mêmes réglages d'encodage pour tous (même résolution, fps, codec, fréquence audio).
-2. Coller les combinaisons sans ré-encoder (`ffmpeg -f concat -safe 0 -i liste.txt -c copy`) : 750 pubs se font vite.
+1. Monter et sous-titrer chaque morceau UNE fois avec le skill `montage-video`, mêmes réglages d'encodage pour tous (même résolution, fps, codec, fréquence audio), sans musique.
+2. Coller les combinaisons sans ré-encoder (`ffmpeg -f concat -safe 0 -i liste.txt -c copy`) : 750 pubs se font vite. Musique voulue : l'ajouter après le collage avec `montage.py son --musique`, pour qu'elle ne coupe pas entre les morceaux.
 3. Nommer chaque pub par sa combinaison : `H07-M2-C1.mp4` dans `04-Exports/pubs/`. Ce nom sert à savoir quel morceau gagne.
 
 ## Étape 5 — Lancer et apprendre
