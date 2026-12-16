@@ -1,4 +1,6 @@
 ---
-description: Configurer (ou modifier) le studio vidéo — outils, image de marque, sous-titres, mémoire
+description: Configurer le studio vidéo, ou changer un réglage (marque, coupes, silences, b-roll, sous-titres, musique)
+argument-hint: "[réglage à changer]"
 ---
-Utilise le skill demarrage du plugin studio-video et commence par la phase 0. $ARGUMENTS
+Utilise le skill demarrage du plugin studio-video. Réglage à changer (vide = configuration complète) : $ARGUMENTS
+Pose les premières questions dans ta première réponse.
