@@ -1,0 +1,13 @@
+{
+  "description": "Lance le questionnaire au premier message quand le studio n'est pas encore configuré.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear",
+        "hooks": [
+          { "type": "command", "command": "cat \"${CLAUDE_PLUGIN_ROOT}/hooks/accueil.txt\"", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}
