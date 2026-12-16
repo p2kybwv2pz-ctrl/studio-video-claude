@@ -1,7 +1,7 @@
 {
   "name": "studio-video",
-  "version": "1.0.0",
-  "description": "Studio vidéo complet dans Claude Code : montage vertical à ton image de marque (coupes, sous-titres style Hormozi, logo, CTA, musique, versions multilingues), scripts YAP, pubs en lot à la Hormozi et VSL.",
+  "version": "1.1.0",
+  "description": "Studio vidéo complet dans Claude Code : questionnaire de départ, montage vertical à ton style (coupes, silences, B-roll, sous-titres, logo, CTA, musique, versions multilingues), scripts YAP, pubs en lot à la Hormozi et VSL.",
   "author": { "name": "Nicolas Aubin" },
   "homepage": "https://github.com/p2kybwv2pz-ctrl/studio-video-claude",
   "repository": "https://github.com/p2kybwv2pz-ctrl/studio-video-claude",
